@@ -9,3 +9,4 @@ My primary responsibility involves getting consistent data readings from the ult
 ### Alice Barnett
 
 ### Aidan Liaw
+My primary responsibility involves receiving data from the base node and translating that into a visualisation (either a heat map or a 3D plot via a custom implementation) on tago.io. This involves my secondary responsibility of taking the IMU readings from Alice's code and converting them into changes in height. 
