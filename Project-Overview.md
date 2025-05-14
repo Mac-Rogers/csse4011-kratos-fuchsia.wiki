@@ -12,3 +12,8 @@ A mobile node will be attached to an RC car which will be driven through a field
 # Wireless Network Communications
 
 # Deliverables and Key Performance Indicator
+1. Initiation of a clearly audible alert tone when the ultrasonic sensor detects an obstacle to the car's path within 100mm
+2. Frequent and accurate polling of the Thingy52's IMU accelerometer z-axis printed to the terminal
+3. BLE communication between mobile and base nodes allowing RSSI data from each iBeacon
+4. Calculation of height differences based on acceleration changes on the z-axis
+5. Visualisation of relative height across the entire iBeacon grid within in the tago.io web dashboard
