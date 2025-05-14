@@ -15,6 +15,7 @@ visualisation of data within the web dashboard
 
 ## Team Members
 ### Mac Rogers
+My primary responsibility involves getting consistent data readings from the ultrasonic sensor attached to the RC car. This needs to be polled frequently to ensure that the alert tone can be immediately engaged once an obstacle comes within 100mm of the front of the vehicle. I will also be responsible for interfacing with the Thingy52's speaker to create a clear and audible alert tone for this scenario.
 
 ### Alice Barnett
 
