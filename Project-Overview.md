@@ -13,8 +13,7 @@ A mobile node will be attached to an RC car which will be driven through a field
 
 ## Wireless Network Communications
 
-## Deliverables and Key Performance Indicator
-
+## Deliverables and Key Performance Indicators
 ### 1. Ultrasonic sensor & speaker
 Initiation of a clearly audible alert tone when the ultrasonic sensor detects an obstacle to the car's path within 100mm
 
