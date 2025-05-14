@@ -1,4 +1,4 @@
-CSSE4011: Advanced Embedded Systems 2025 Project by Alice Barnett, Aidian Liaw, & Mac Rogers
+CSSE4011: Advanced Embedded Systems 2025 Project by Alice Barnett, Aidan Liaw, & Mac Rogers
 
 Topic E Accelerometer-based terrain mapping using an RC car and iBeacon localisation.
 
@@ -18,4 +18,4 @@ visualisation of data within the web dashboard
 
 ### Alice Barnett
 
-### Aidian Liaw
+### Aidan Liaw
