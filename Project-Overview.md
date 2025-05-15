@@ -73,17 +73,19 @@ An illustration of the message protocol is shown in the below diagram.
   "(add) [X]", "(remove) [X]", "(list)", "(threshold) [n]", and "(tone) [n]" commands.
 
 ## Deliverables and Key Performance Indicators
+In order to accurately gauge the progress made towards the project and evaluate its overall success the following deliverables and KPIs have been developed. Each objective encompasses a unique domain of the project and has been determined vital to the overall functionality of the project.
+
 ### Ultrasonic sensor & speaker
-Initiation of a clearly audible alert tone when the ultrasonic sensor detects an obstacle to the car's path within 100mm
+The system must reliably initiate a clearly audible alert tone through the on-board speaker whenever the ultrasonic sensor detects an obstacle within 100mm directly in front of the RC car.
 
 ### IMU reading
-Frequent and accurate polling of the Thingy52's IMU accelerometer z-axis printed to the terminal
+The Thingy52’s IMU must poll and print z-axis accelerometer readings to the terminal at regular, frequent intervals, ensuring both timely and accurate capture of vertical acceleration data.
 
 ### Wireless Communication
-BLE communication between mobile and base nodes allowing RSSI data from each iBeacon
+The mobile node must maintain BLE connectivity with the base node, successfully transmitting RSSI data received from each iBeacon encountered as the RC car moves through the field.
 
 ### Relative height mapping
-Calculation of height differences based on acceleration changes on the z-axis
+The system must process and calculate changes in height by analyzing variations in z-axis acceleration data from the IMU, enabling determination of relative elevation as the car traverses the terrain.
 
 ### Visualisation
-Visualisation of relative height across the entire iBeacon grid within in the tago.io web dashboard
+The tago.io web dashboard must display a visual representation of the mapped relative height data, covering the full area defined by the iBeacon grid, to provide a clear overview of terrain elevation changes.
