@@ -8,6 +8,15 @@ A mobile node will be attached to an RC car which will be driven through a field
 ### Software Flows Charts
 
 ## DIKW Pyramid Abstraction
+The source of data within the system, is the IMU (inertial measurement unit) of the mobile node. The data it provides are binary values. In particular, binary values of focus are its accelerometer readings along three axes.
+
+By reading its datasheet, it can be determined that the IMU's accelerometer readings are information in the x, y, and z axes, are measured in metres per second squared, and can range from plus-minus 2, to plus-minus 4, to plus-minus 8, to plus-minus 16, depending on its configuration.
+
+Through further readings and education, the knowledge of the the mobile node's orientation angles from the acceleration values can be derived. More detail on this can be found at AD's AN-1057.
+
+Finally, through wisdom, it can be determined whether the angle is appropriate, whether the mobile node is moving upwards or downwards, whether the mobile node can keep moving in that direction based on specific criterion that determines whether the acceleration of the device is enough to overcome the steepness of the path it is travelling.
+
+Through
 
 ## System Integration
 
