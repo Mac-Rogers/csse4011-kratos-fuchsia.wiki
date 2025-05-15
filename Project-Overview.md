@@ -28,17 +28,17 @@ Finally, through wisdom, it can be determined whether the angle is appropriate, 
 ## Wireless Network Communications
 
 ## Deliverables and Key Performance Indicators
-### 1. Ultrasonic sensor & speaker
+### Ultrasonic sensor & speaker
 Initiation of a clearly audible alert tone when the ultrasonic sensor detects an obstacle to the car's path within 100mm
 
-### 2. IMU reading
+### IMU reading
 Frequent and accurate polling of the Thingy52's IMU accelerometer z-axis printed to the terminal
 
-### 3. Wireless Communication
+### Wireless Communication
 BLE communication between mobile and base nodes allowing RSSI data from each iBeacon
 
-### 4. Relative height mapping
+### Relative height mapping
 Calculation of height differences based on acceleration changes on the z-axis
 
-### 5. Visualisation
+### Visualisation
 Visualisation of relative height across the entire iBeacon grid within in the tago.io web dashboard
