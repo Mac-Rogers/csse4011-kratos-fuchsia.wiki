@@ -12,7 +12,7 @@ A mobile node will be attached to an RC car which will be driven through a field
 The source of data within the system, is the IMU (inertial measurement unit) of the mobile node. The data it provides are binary values. In particular, binary values of focus are its accelerometer readings along three axes.
 
 ### Information
-By reading its datasheet, it can be determined that the IMU's accelerometer readings are information in the x, y, and z axes, are measured in metres per second squared, and can range from plus-minus 2, to plus-minus 4, to plus-minus 8, to plus-minus 16, depending on its configuration.
+By reading its datasheet, it can be determined that the IMU's accelerometer readings are information in the x, y, and z axes, are measured in metres per second squared, and can range from plus-minus 2g, to plus-minus 4g, to plus-minus 8g, to plus-minus 16g, depending on its configuration.
 
 ### Knowledge
 Through further readings and education, the knowledge of the the mobile node's orientation angles from the acceleration values can be derived. More detail on this can be found at AD's AN-1057.
@@ -24,6 +24,11 @@ Finally, through wisdom, it can be determined whether the angle is appropriate, 
 ![CSSE4011 Milestone DIKW Pyramid drawio](https://github.com/user-attachments/assets/46e45768-2cde-4038-a27a-595e369397d4)
 
 ## System Integration
+The only sensor within the system (unless BLE is included) is the IMU. This sensor measures inertia, specifically degrees per second from the gyrometer, meters per second squared from the accelerometer, and micro teslas from the magnetometer, which measure angular velocity, acceleration, and magnetic flux density respectively.
+
+From the IMU, the acceleration data is required, as it can be used to determine the orientation angles (pitch, yaw, and roll) of the system. By reading over I2C, three 2's complement 16-bit acceleration values can be obtained, each corresponding to a different axis. The scale of these values depends on how the IMU is set, but can range from plus-minus 2g, to plus-minus 4g, to plus-minus 8g, to plus-minus 16g, depending on its configuration. g means the gravity of Earth, or 9.81 metres per second squared.
+
+The IMU sensor is integrated into the mobile node, the Nordic Thingy:52. The accelerometer sensor data of the IMU is processed to get the orientation angles, which is sent to the base node (the Nordic nRF52840 DK) alongside coordinate information, which is then passed onto tago.io via HTTPS to plot.
 
 ## Wireless Network Communications
 
