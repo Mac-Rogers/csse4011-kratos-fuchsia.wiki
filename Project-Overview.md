@@ -8,12 +8,6 @@ A mobile node will be attached to an RC car which will be driven through a field
 ### Hardware Diagram
 ![image](https://github.com/user-attachments/assets/e2ca6c7d-3244-409e-9e81-d3c3674ed289)
 
-### Software Flows Charts
-#### Base node
-
-#### Mobile node
-![image](https://github.com/user-attachments/assets/b3aac390-9e1c-409f-8a65-072a77bbed00)
-
 ## DIKW Pyramid Abstraction
 ### Data
 The source of data within the system, is the IMU (inertial measurement unit) of the mobile node. The data it provides are binary values. In particular, binary values of focus are its accelerometer readings along three axes.
@@ -53,6 +47,13 @@ Another sensor within the system is the ultrasonic sensor. This sensor allows th
 From the time distance recorded, it can be used to determine the distance between the ultrasonic sensor and the object facing it via d = (vt)/2, whereby v is the speed of sound at whatever temperature and humidity conditions.
 
 The ultrasonic sensor is integrated into the mobile node, the Nordic Thingy:52. The ultrasonic sensor data is processed to get the distance between it and the object it is facing, which is processed by the mobile node to set its speaker to play under certain conditions (namely when the mobile node is too close to another object).
+
+### Software Flows Charts
+#### Base node
+![image](https://github.com/user-attachments/assets/58964480-553d-4b46-a550-9c1766b379bd)
+
+#### Mobile node
+![image](https://github.com/user-attachments/assets/b3aac390-9e1c-409f-8a65-072a77bbed00)
 
 ## Wireless Network Communication
 
