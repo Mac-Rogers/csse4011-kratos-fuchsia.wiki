@@ -30,7 +30,47 @@ From the IMU, the acceleration data is required, as it can be used to determine 
 
 The IMU sensor is integrated into the mobile node, the Nordic Thingy:52. The accelerometer sensor data of the IMU is processed to get the orientation angles, which is sent to the base node (the Nordic nRF52840 DK) alongside coordinate information, which is then passed onto tago.io via HTTPS to plot.
 
-## Wireless Network Communications
+## Wireless Network Communication
+
+The elements and interconnections in the wireless communication architecture
+are shown in the below diagram.
+
+![wireless](https://github.com/user-attachments/assets/67f2afca-4603-43b4-b030-9a334ef75812)
+
+- The iBeacons periodically emit BLE advertisements. The mobile node periodically
+  reads them. The only relevant information: beacon identity and RSSI. As soon
+  as the mobile node reads this, it is communicated to the base node (see protocol).
+  The positions of the iBeacons (including height) are hardcoded.
+- The ultrasonic sensor periodically emits pulses of ultrasonic sound and measures
+  the volume of its reflection. This information (preprocessed into a distance value)
+  is immediately communicated to the base node.
+- *Upon receipt* of a command from the base node to the mobile node, an audible
+  alert tone is played. The frequency is specified by the protocol.
+- All wireless communications are described above: communication between the
+  base node and PC is via UART.
+
+An illustration of the message protocol is shown in the below diagram.
+
+![protocol](https://github.com/user-attachments/assets/d9df70d3-65d3-4ac5-9452-5eadc716fe5a)
+
+- The mobile node will send all relevant data to the base node, regardless
+  of filtering or threshold settings.
+  A message from a beacon will trigger a "(beacon) [X] [n]" message, where
+  X is the identity of the beacon, and n is the negative of the RSSI value.
+  A reading from the ultrasonic sensor will trigger a "(obstacle) [n]" message,
+  where n is the estimated distance of the reflecting obstacle in meters.
+- If the base node receives "(beacon)" message, AND if the associated letter is in
+  its list of active beacons, it will compute an estimation for the coordinates
+  of the mobile node, and send an associated "(coords) [x] [y] [z]" message
+  to the PC.
+- If the base node receives an "(obstacle)" message, such that the associated
+  distance is less than or equal to its distance threshold, it will automatically send a
+  "(beep) [f]" message to the mobile node, with associated frequency.
+  Of course, the mobile node will react by emitting such a tone.
+  The obstacle message will be passed unaltered to the PC, for visualization purposes.
+- The set of beacons, the distance threshold, and the beeper tone, can all
+  be configured by the PC (via UART, possibly from a shell command) via the
+  "(add) [X]", "(remove) [X]", "(list)", "(threshold) [n]", and "(tone) [n]" commands.
 
 ## Deliverables and Key Performance Indicators
 ### Ultrasonic sensor & speaker
