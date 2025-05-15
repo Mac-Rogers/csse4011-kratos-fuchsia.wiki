@@ -36,11 +36,18 @@ Finally, through wisdom, it can be determined that if the distance reading is be
 ![CSSE4011 Milestone DIKW Pyramid drawio](https://github.com/user-attachments/assets/46e45768-2cde-4038-a27a-595e369397d4)
 
 ## System Integration
-The only sensor within the system (unless BLE is included) is the IMU. This sensor measures inertia, specifically degrees per second from the gyrometer, meters per second squared from the accelerometer, and micro teslas from the magnetometer, which measure angular velocity, acceleration, and magnetic flux density respectively.
+One sensor within the system is the IMU. This sensor measures inertia, specifically degrees per second from the gyrometer, meters per second squared from the accelerometer, and micro teslas from the magnetometer, which measure angular velocity, acceleration, and magnetic flux density respectively.
 
 From the IMU, the acceleration data is required, as it can be used to determine the orientation angles (pitch, yaw, and roll) of the system. By reading over I2C, three 2's complement 16-bit acceleration values can be obtained, each corresponding to a different axis. The scale of these values depends on how the IMU is set, but can range from plus-minus 2g, to plus-minus 4g, to plus-minus 8g, to plus-minus 16g, depending on its configuration. g means the gravity of Earth, or 9.81 metres per second squared.
 
 The IMU sensor is integrated into the mobile node, the Nordic Thingy:52. The accelerometer sensor data of the IMU is processed to get the orientation angles, which is sent to the base node (the Nordic nRF52840 DK) alongside coordinate information, which is then passed onto tago.io via HTTPS to plot.
+
+
+Another sensor within the system is the ultrasonic sensor. This sensor allows the mobile node to generate an ultrasonic pulse, and then receive an ultrasonic pulse. The time difference between sending and receiving a pulse can be in seconds.
+
+From the time distance recorded, it can be used to determine the distance between the ultrasonic sensor and the object facing it via d = (vt)/2, whereby v is the speed of sound at whatever temperature and humidity conditions.
+
+The ultrasonic sensor is integrated into the mobile node, the Nordic Thingy:52. The ultrasonic sensor data is processed to get the distance between it and the object it is facing, which is processed by the mobile node to set its speaker to play under certain conditions (namely when the mobile node is too close to another object).
 
 ## Wireless Network Communication
 
