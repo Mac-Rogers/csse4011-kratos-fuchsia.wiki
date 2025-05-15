@@ -3,9 +3,12 @@ A mobile node will be attached to an RC car which will be driven through a field
 
 ## System Overview
 ### Hardware Diagram
-![image](https://github.com/user-attachments/assets/c4e2c4be-2b50-4d46-9a5c-13e41e0189bc)
+![image](https://github.com/user-attachments/assets/07b91809-5fd2-4254-a474-08a4efade3c4)
 
 ### Software Flows Charts
+#### Base node
+
+#### Mobile node
 
 ## DIKW Pyramid Abstraction
 ### Data
