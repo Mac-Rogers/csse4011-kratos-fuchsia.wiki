@@ -9,6 +9,7 @@ A mobile node will be attached to an RC car which will be driven through a field
 #### Base node
 
 #### Mobile node
+![image](https://github.com/user-attachments/assets/03692670-bbb5-47e1-bddd-836b93da048d)
 
 ## DIKW Pyramid Abstraction
 ### Data
