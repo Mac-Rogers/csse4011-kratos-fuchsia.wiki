@@ -32,8 +32,10 @@ Finally, through wisdom, it can be determined whether the angle is appropriate, 
 
 Finally, through wisdom, it can be determined that if the distance reading is below a given threshold, that the mobile node should use its speaker to notify to the user that a collision is imminent if the mobile node keeps moving in a given direction.
 
-### Diagram
+### Diagrams
 ![CSSE4011 Milestone DIKW Pyramid drawio](https://github.com/user-attachments/assets/46e45768-2cde-4038-a27a-595e369397d4)
+![CSSE4011 Milestone DIKW Pyramid 2 drawio](https://github.com/user-attachments/assets/7e09f95e-14da-4a77-ba91-b8b3dd44195a)
+
 
 ## System Integration
 One sensor within the system is the IMU. This sensor measures inertia, specifically degrees per second from the gyrometer, meters per second squared from the accelerometer, and micro teslas from the magnetometer, which measure angular velocity, acceleration, and magnetic flux density respectively.
