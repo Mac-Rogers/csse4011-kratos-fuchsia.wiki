@@ -16,7 +16,7 @@ Through further readings and education, the knowledge of the the mobile node's o
 
 Finally, through wisdom, it can be determined whether the angle is appropriate, whether the mobile node is moving upwards or downwards, whether the mobile node can keep moving in that direction based on specific criterion that determines whether the acceleration of the device is enough to overcome the steepness of the path it is travelling.
 
-Through
+![CSSE4011 Milestone DIKW Pyramid drawio](https://github.com/user-attachments/assets/46e45768-2cde-4038-a27a-595e369397d4)
 
 ## System Integration
 
