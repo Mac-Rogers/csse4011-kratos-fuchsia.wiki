@@ -3,7 +3,7 @@ A mobile node will be attached to an RC car which will be driven through a field
 
 ## System Overview
 ### Hardware Diagram
-![image](https://github.com/user-attachments/assets/9ce5b87c-7584-498b-83e8-4894ce676de0)
+![image](https://github.com/user-attachments/assets/c4e2c4be-2b50-4d46-9a5c-13e41e0189bc)
 
 ### Software Flows Charts
 
